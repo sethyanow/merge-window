@@ -1,0 +1,11 @@
+{
+  "api": 2,
+  "name": "sethyanow",
+  "version": "1.0.0",
+  "title": "Merge window",
+  "placement": {
+    "x": "left",
+    "y": "bottom"
+  },
+  "size": "content"
+}

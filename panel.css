@@ -1,0 +1,19 @@
+.mw { display: flex; flex-direction: column; gap: var(--space-2); }
+.mw-hud { display: flex; justify-content: space-between; font-family: var(--font-mono); font-size: var(--text-xs); color: var(--fg-3); }
+.mw-hud b { font-weight: inherit; color: var(--fg-1); }
+.mw-stage { position: relative; }
+.mw-field { cursor: pointer; outline: none; border-radius: var(--radius-xs); user-select: none; -webkit-user-select: none; touch-action: manipulation; }
+.mw-field:focus-visible { box-shadow: var(--focus-ring-inset); }
+/* The canvas draws its question marks in the font set here. */
+.mw-field canvas { display: block; width: 100%; font-family: var(--font-mono); font-size: var(--text-sm); font-weight: var(--weight-medium); }
+/* The plate takes the lower half of the field, or the upper half when the first mate is low. */
+.mw-plate { position: absolute; inset: 58% var(--space-3) auto; display: flex; flex-direction: column; gap: var(--space-1); padding: var(--space-2) var(--space-3); text-align: center; text-wrap: balance; line-height: 1.35; pointer-events: none; border: 1px solid var(--line-1); border-radius: var(--radius-m); background: var(--bg-1); }
+.mw-plate[data-high] { top: 12%; }
+.mw-plate[hidden] { display: none; }
+.mw-plate b { font-weight: var(--weight-medium); font-size: var(--text-base); color: var(--fg-1); }
+.mw-plate span { font-size: var(--text-sm); color: var(--fg-2); }
+.mw-toast { position: absolute; inset: auto auto var(--space-3) 50%; transform: translateX(-50%); white-space: nowrap; padding: 0 var(--space-2); font-family: var(--font-mono); font-size: var(--text-xs); color: var(--fg-1); pointer-events: none; border-radius: var(--radius-s); background: var(--bg-1); }
+.mw-toast:empty { display: none; }
+.mw-modes { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-1); }
+.mw-keys { display: flex; align-items: center; gap: var(--space-1); font-size: var(--text-xs); color: var(--fg-3); }
+.mw-keys span + kbd { margin-left: var(--space-1); }
