@@ -3,8 +3,8 @@
 A small flying game for the side rail of [Infinitary](https://getinfinitary.com/). You fly the first mate through the gaps between stacks of changes. Each gap you clear merges a change.
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="preview-light.png">
-  <img src="preview-dark.png" width="320" alt="The Merge window panel, ready to play, with three difficulty buttons and Autopilot">
+  <source media="(prefers-color-scheme: light)" srcset="gameplay-light.png">
+  <img src="gameplay-dark.png" width="320" alt="Merge window in play. The first mate, a small wireframe cube, flies toward a gap in a stack of changes, with a bug behind it and a merge conflict ahead. Eight changes are merged so far.">
 </picture>
 
 ## Add it to your Infinitary
